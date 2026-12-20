@@ -1,0 +1,11 @@
+build/
+keystore.jks
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.iml
+.idea/
+.vscode/
+.DS_Store
+compiled-res.zip

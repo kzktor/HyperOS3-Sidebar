@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperOS3侧栏侧滑呼出</string>
+    <string name="module_description">为HyperOS 3桌面添加侧边栏侧滑停顿打开的功能，需要搭配HyperOS 4的手机管家</string>
+</resources>
