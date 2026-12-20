@@ -359,10 +359,8 @@ final class GestureHook {
             if (w <= 0 || h <= 0) {
                 return;
             }
-            // v1 targets portrait phone layout, matching the OS4 phone gesture.
-            if (w > h) {
-                return;
-            }
+            // Portrait and landscape both use the current screen width/height;
+            // the edge, vertical zone and sidebar geometry are computed live.
             float x = ev.getRawX();
             float y = ev.getRawY();
             float edgePx = dp(dm.density, EDGE_DP);
